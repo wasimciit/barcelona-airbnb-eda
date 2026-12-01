@@ -305,9 +305,26 @@ Open `barcelona_airbnb_eda.ipynb` and run the cells in order.
 
 The notebook saves the cleaned data as:
 
-``` text
-listings_clean.csv.gz
-```
+### Price by Room Type and Quote Length
+![Price by room type and quote length](images/price_is_a_quote.png)
+
+### Price Missingness
+![Price missingness](images/price_missingness.png)
+
+### Outlier Analysis
+![Outlier analysis](images/outliers.png)
+
+### Host Concentration
+![Host concentration](images/host_concentration.png)
+
+### Geographic Analysis
+![Geographic analysis](images/geography.png)
+
+### Licence Analysis
+![Licence analysis](images/licences.png)
+
+### Listing Segments
+![Listing segments](images/segments.png)
 
 The final validation checks include unique listing IDs, positive
 non-missing prices, valid capacity and room fields, plausible
